@@ -1,0 +1,16 @@
+{
+  "name": "sneakernet-message-broker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地消息代理：隔离网络下基于文件拷贝的多记录器/多站点有序消息转运（TypeScript + node:sqlite，零第三方依赖）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings test/harness.ts",
+    "broker": "node --experimental-strip-types --no-warnings bin/cli.ts broker",
+    "station": "node --experimental-strip-types --no-warnings bin/cli.ts station"
+  },
+  "license": "MIT"
+}
